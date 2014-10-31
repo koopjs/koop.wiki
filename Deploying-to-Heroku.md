@@ -26,7 +26,15 @@ This document is a place to capture the process of just one potential path for d
     npm install https://github.com/chelm/koop-gist/tarball/master --save
     ```
 
-3. Reset the git origin to a new Git (you need to make this repo)
+3. Update the `package.json` to include the providers you are interested in
+    ```
+    ...
+    "git-rev": "~0.2.1",
+    "koop-github": "https://github.com/chelm/koop-github/tarball/master",
+    ...
+    ```
+
+4. Point 'origin' at your own repository (and push your changes)
 
     ```
     git remote set-url origin git@github.com:{yourname}/{your-koop--deploy-repo}.git
@@ -34,7 +42,7 @@ This document is a place to capture the process of just one potential path for d
     git push -u origin master
     ```
 
-4. Create a heroku app
+5. Create a heroku app
 
     ```
     heroku create --stack cedar-14
