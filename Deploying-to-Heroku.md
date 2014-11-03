@@ -26,13 +26,7 @@ This document is a place to capture the process of just one potential path for d
     npm install https://github.com/chelm/koop-gist/tarball/master --save
     ```
 
-3. Update the `package.json` to include the providers you are interested in
-    ```
-    ...
-    "git-rev": "~0.2.1",
-    "koop-github": "https://github.com/chelm/koop-github/tarball/master",
-    ...
-    ```
+The ``--save`` option should add the providers you installed to your `package.json` file.
 
 4. Point 'origin' at your own repository (and push your changes)
 
