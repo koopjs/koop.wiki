@@ -1,0 +1,11 @@
+koop provides an extensible framework so that developers can write additional providers. 
+
+Here are some that have been written already:
+* [ArcGIS Online](https://github.com/chelm/koop-agol)
+* [GitHub](https://github.com/chelm/koop-github)
+* [GitHub gist](https://github.com/chelm/koop-gist)
+* [Socrata](https://github.com/chelm/koop-socrata)
+* [Citybikes](https://github.com/nixta/koop-citybikes)
+
+to do:
+add more doc to explain how exactly to write a custom provider
