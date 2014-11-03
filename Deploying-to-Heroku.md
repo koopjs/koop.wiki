@@ -14,7 +14,7 @@ This document is a place to capture the process of just one potential path for d
     git clone git@github.com:Esri/koop.git
     ```
 
-2. Enter the koop project directory and install some providers
+2. Enter the koop project directory and install some [providers](Koop-Providers-(an-ecosystem))
 
     ```
     cd koop
