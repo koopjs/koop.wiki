@@ -8,5 +8,8 @@ Here are some that have been written already:
 * [Citybikes](https://github.com/nixta/koop-citybikes)
 * [CKAN](https://github.com/chelm/koop-ckan)
 
+Here are some people are still working on:
+* [ElasticSearch](https://github.com/ajturner/koop-elasticsearch)
+
 to do:
 add more doc to explain how exactly to write a custom provider
