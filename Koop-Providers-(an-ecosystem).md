@@ -7,6 +7,7 @@ Here are some that have been written already:
 * [Socrata](https://github.com/chelm/koop-socrata)
 * [Citybikes](https://github.com/nixta/koop-citybikes)
 * [CKAN](https://github.com/chelm/koop-ckan)
+* [MongoDB](https://github.com/chelm/koop-mongo)
 
 Here are some people are still working on:
 * [ElasticSearch](https://github.com/ajturner/koop-elasticsearch)
