@@ -8,6 +8,11 @@ Here are some that have been written already:
 * [Citybikes](https://github.com/nixta/koop-citybikes)
 * [CKAN](https://github.com/chelm/koop-ckan)
 * [MongoDB](https://github.com/chelm/koop-mongo)
+* [American Community Survey](https://github.com/chelm/koop-acs)
+* [Cloudant](https://github.com/cloudant/koop-cloudant)
+* [OpenStreetMap](https://github.com/chelm/koop-osm)
+* [GeoCommons](https://github.com/chelm/koop-geocommons)
+* [VRBO](https://github.com/chelm/koop-vrbo)
 
 Here are some people are still working on:
 * [ElasticSearch](https://github.com/ajturner/koop-elasticsearch)
