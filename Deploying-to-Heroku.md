@@ -1,1 +1,0 @@
-Moved to http://koopjs.github.io/docs/heroku.html
