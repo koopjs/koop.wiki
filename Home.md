@@ -1,1 +1,1 @@
-Welcome to the koop wiki!
+Koop documentation has moved to http://koopjs.github.io/docs/
