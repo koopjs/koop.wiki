@@ -1,1 +1,1 @@
-Check out our sample app and instructions [here](https://github.com/koopjs/koop-sample-app/blob/master/docs/DEPLOY_TO_HEROKU.md).
+Moved to http://koopjs.github.io/docs/heroku.html
