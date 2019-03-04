@@ -1,1 +1,1 @@
-Koop documentation has moved to http://koopjs.github.io/docs/
+Koop documentation has moved to https://koopjs.github.io/
