@@ -1,1 +1,0 @@
-For general documentation about the Koop framework, including usage and plugin development, please visit  https://koopjs.github.io/.  This wiki contains documentation regarding the structure of the this monorepo, automation of releases, and automation of dependency upgrades.
